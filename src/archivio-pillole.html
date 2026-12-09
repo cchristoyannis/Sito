@@ -6,8 +6,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Archivio Pillole ESG · Constantino Christoyannis</title>
 <meta name="description" content="Tutte le Pillole ESG di Constantino Christoyannis: le notizie della settimana lette in chiave di valore.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Spectral:ital,wght@1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<style>/* caratteri serviti dal sito (cartella /fonts, licenze OFL lì dentro): nessuna richiesta a Google */
+@font-face{font-family:"Archivo";src:url(/fonts/archivo.woff2) format("woff2");font-weight:500 800;font-stretch:100% 118%;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(/fonts/plex-sans.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/fonts/plex-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Spectral";src:url(/fonts/spectral-italic-400.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Spectral";src:url(/fonts/spectral-italic-500.woff2) format("woff2");font-style:italic;font-weight:500;font-display:swap}
+</style>
 <style>
 :root{
   --deep:#0a1631; --deep-2:#173561; --on-deep:#eef2f8; --on-deep-muted:#a9b8d2;
@@ -61,6 +68,19 @@ main .wrap{padding-block:56px 72px}
 footer{background:var(--deep);color:var(--on-deep-muted);font-size:.85rem}
 footer .wrap{padding-block:24px}
 footer a{color:inherit}
+/* indice dei temi (12.2026): voci che sono link alle pagine tema e, con JavaScript, filtri */
+.idx{position:sticky;top:0;z-index:5;background:var(--paper-2);padding:12px 0 14px;margin:0 0 26px;border-bottom:1px solid var(--rule)}
+.idx p{font:500 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.idx ul{list-style:none;margin:0;padding:0;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.idx ul::-webkit-scrollbar{display:none}
+.idx ul a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font-weight:600;font-size:.9rem;text-decoration:none;white-space:nowrap;border-radius:999px}
+.idx ul a small{font:500 .72rem var(--mono);color:var(--muted)}
+.idx ul a[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:var(--on-deep)}
+.idx ul a[aria-pressed="true"] small{color:var(--on-deep-muted)}
+.idx ul a:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.idx .go{display:block;margin:10px 0 0;font-size:.9rem;min-height:1.3em}.idx .go a{color:var(--ledger);font-weight:600}
+@media (min-width:900px){.idx ul{flex-wrap:wrap;overflow:visible}}
+.pill .tags a.tag{border:0;padding:0;letter-spacing:.06em;text-decoration:underline;text-underline-offset:3px}.pill .tags a.tag:hover,.pill .tags a.tag:focus-visible{background:none;color:var(--ink)}
 </style>
 </head>
 <body>
@@ -78,9 +98,10 @@ footer a{color:inherit}
     </div>
     <!-- Generato da strumenti/genera_pillole.py: non modificare a mano. -->
 <!-- PILLOLE-START -->
+    <nav class="idx" id="idx" aria-label="Temi"><p><span lang="it">Sfoglia per tema</span><span lang="en">Browse by theme</span></p><ul><li><a href="#" data-t="tutti" aria-pressed="true"><span lang="it">Tutte</span><span lang="en">All</span> <small>15</small></a></li><li><a href="temi/reporting-esg-csrd.html" data-t="reporting-esg-csrd" aria-pressed="false"><span lang="it">Reporting e CSRD</span><span lang="en">Reporting and CSRD</span> <small>3</small></a></li><li><a href="temi/filiera-esg.html" data-t="filiera-esg" aria-pressed="false"><span lang="it">Filiera</span><span lang="en">Supply chain</span> <small>7</small></a></li><li><a href="temi/finanza-sostenibile-rating-credito.html" data-t="finanza-sostenibile-rating-credito" aria-pressed="false"><span lang="it">Finanza, rating e credito</span><span lang="en">Finance, ratings and credit</span> <small>6</small></a></li><li><a href="temi/governance-social-certificazioni-esg.html" data-t="governance-social-certificazioni-esg" aria-pressed="false"><span lang="it">Governance, social e certificazioni</span><span lang="en">Governance, social and certifications</span> <small>3</small></a></li><li><a href="temi/consulenza-ambientale-compliance.html" data-t="consulenza-ambientale-compliance" aria-pressed="false"><span lang="it">Ambiente e compliance</span><span lang="en">Environment and compliance</span> <small>2</small></a></li></ul><span class="go" aria-live="polite"></span></nav>
     <h2 class="month"><span lang="it">Dicembre 2026</span><span lang="en">December 2026</span></h2>
     <div class="pills">
-        <article class="pill">
+        <article class="pill" data-temi="finanza-sostenibile-rating-credito">
           <time datetime="2026-12-08">08.12.2026</time>
           <h3 lang="it">BCE: le banche misurano le emissioni dei clienti</h3><h3 lang="en">ECB: banks measure their clients&#x27; emissions</h3>
           <p lang="it">Le emissioni finanziate dalle banche dell&#x27;area euro sono scese del 36% tra 2018 e 2025: i dati vengono dalle imprese.</p>
@@ -88,7 +109,7 @@ footer a{color:inherit}
           <a href="pillole/2026-12-08-bce-emissioni-finanziate.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/finanza-sostenibile-rating-credito.html">→ <span lang="it">Finanza Sostenibile, Rating ESG e Accesso al Credito</span><span lang="en">Sustainable Finance, ESG Ratings and Access to Credit</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="filiera-esg finanza-sostenibile-rating-credito">
           <time datetime="2026-12-03">03.12.2026</time>
           <h3 lang="it">BEI e UniCredit: 100 milioni per la filiera eolica</h3><h3 lang="en">EIB and UniCredit: EUR 100 million for the wind supply chain</h3>
           <p lang="it">La BEI dà a UniCredit 100 milioni di controgaranzia per mobilitare fino a 1,6 miliardi nella filiera eolica europea: la commessa e la garanzia passano sempre più dai dati ESG dei fornitori.</p>
@@ -96,7 +117,7 @@ footer a{color:inherit}
           <a href="pillole/2026-12-03-bei-unicredit-eolico.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/filiera-esg.html">→ <span lang="it">Filiera ESG</span><span lang="en">Supply Chain ESG</span></a><a class="tag" href="temi/finanza-sostenibile-rating-credito.html">→ <span lang="it">Finanza Sostenibile, Rating ESG e Accesso al Credito</span><span lang="en">Sustainable Finance, ESG Ratings and Access to Credit</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="filiera-esg">
           <time datetime="2026-12-01">01.12.2026</time>
           <h3 lang="it">Meta rivede lo zero netto: le sue emissioni sono quelle dei fornitori</h3><h3 lang="en">Meta reviews net zero: its emissions are its suppliers&#x27; emissions</h3>
           <p lang="it">Le emissioni di Meta salgono del 45% e il 99% è Scope 3: chi fornisce grandi gruppi deve aspettarsi richieste di dati misurati, non stime sulla spesa.</p>
@@ -107,7 +128,7 @@ footer a{color:inherit}
     </div>
     <h2 class="month"><span lang="it">Novembre 2026</span><span lang="en">November 2026</span></h2>
     <div class="pills">
-        <article class="pill">
+        <article class="pill" data-temi="reporting-esg-csrd finanza-sostenibile-rating-credito">
           <time datetime="2026-11-26">26.11.2026</time>
           <h3 lang="it">Il capitale naturale è la prossima impronta carbonica</h3><h3 lang="en">Natural capital is the next carbon footprint</h3>
           <p lang="it">Amazon finanzia sensori anti-perdite e zone umide in Germania per restituire l&#x27;acqua che usa: chi misura la propria dipendenza dalla natura sceglie dove intervenire, e le banche iniziano a chiederlo.</p>
@@ -115,7 +136,7 @@ footer a{color:inherit}
           <a href="pillole/2026-11-26-capitale-naturale-credito.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/reporting-esg-csrd.html">→ <span lang="it">Reporting ESG, CSRD e Bilancio di Sostenibilità</span><span lang="en">ESG Reporting, CSRD and Sustainability Reports</span></a><a class="tag" href="temi/finanza-sostenibile-rating-credito.html">→ <span lang="it">Finanza Sostenibile, Rating ESG e Accesso al Credito</span><span lang="en">Sustainable Finance, ESG Ratings and Access to Credit</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="finanza-sostenibile-rating-credito filiera-esg">
           <time datetime="2026-11-24">24.11.2026</time>
           <h3 lang="it">Banche a dieci anni, filiera stimata sulla spesa: il punto debole dei piani di riduzione</h3><h3 lang="en">Banks look ten years ahead, supply chains are estimated from spending: the weak spot of reduction plans</h3>
           <p lang="it">Le banche valutano i rischi ESG su dieci anni, ma solo il 4% delle imprese misura lo Scope 3 con dati primari dei fornitori.</p>
@@ -123,7 +144,7 @@ footer a{color:inherit}
           <a href="pillole/2026-11-24-banche-filiera-scope3.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/finanza-sostenibile-rating-credito.html">→ <span lang="it">Finanza Sostenibile, Rating ESG e Accesso al Credito</span><span lang="en">Sustainable Finance, ESG Ratings and Access to Credit</span></a><a class="tag" href="temi/filiera-esg.html">→ <span lang="it">Filiera ESG</span><span lang="en">Supply Chain ESG</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="reporting-esg-csrd">
           <time datetime="2026-11-19">19.11.2026</time>
           <h3 lang="it">Esonero CSRD e nuovo standard di assurance: si tratta davvero di danni?</h3><h3 lang="en">CSRD exemption and the new assurance standard: is it really damage?</h3>
           <p lang="it">Il D.L. 193/2026 anticipa le soglie dell&#x27;Omnibus per il 2026-27, mentre la Commissione mette in consultazione lo standard UE unico di limited assurance.</p>
@@ -131,7 +152,7 @@ footer a{color:inherit}
           <a href="pillole/2026-11-19-csrd-esonero-assurance.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/reporting-esg-csrd.html">→ <span lang="it">Reporting ESG, CSRD e Bilancio di Sostenibilità</span><span lang="en">ESG Reporting, CSRD and Sustainability Reports</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="filiera-esg governance-social-certificazioni-esg">
           <time datetime="2026-11-17">17.11.2026</time>
           <h3 lang="it">Golden Goose e la filiera: integrare e verificare i fornitori</h3><h3 lang="en">Golden Goose and its supply chain: integrating and verifying suppliers</h3>
           <p lang="it">Dopo il caso di caporalato nella moda, un esempio di risposta con i numeri: fornitori integrati, audit esterni anche senza preavviso, controlli fino ai subfornitori.</p>
@@ -139,7 +160,7 @@ footer a{color:inherit}
           <a href="pillole/2026-11-17-golden-goose-filiera.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/filiera-esg.html">→ <span lang="it">Filiera ESG</span><span lang="en">Supply Chain ESG</span></a><a class="tag" href="temi/governance-social-certificazioni-esg.html">→ <span lang="it">Governance, Social e Certificazioni ESG</span><span lang="en">Governance, Social and ESG Certifications</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="filiera-esg governance-social-certificazioni-esg">
           <time datetime="2026-11-12">12.11.2026</time>
           <h3 lang="it">Moda e filiera: il valore del Made in Italy va dimostrato con i dati</h3><h3 lang="en">Fashion and supply chains: Made in Italy&#x27;s value must be proven with data</h3>
           <p lang="it">Leone XIV avverte che l&#x27;impresa si disumanizza quando il profitto è l&#x27;unico criterio di successo. Intanto un&#x27;altra azienda della moda finisce in amministrazione giudiziaria per non aver controllato i terzisti.</p>
@@ -147,7 +168,7 @@ footer a{color:inherit}
           <a href="pillole/2026-11-12-moda-filiera-impatto-sociale.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/filiera-esg.html">→ <span lang="it">Filiera ESG</span><span lang="en">Supply Chain ESG</span></a><a class="tag" href="temi/governance-social-certificazioni-esg.html">→ <span lang="it">Governance, Social e Certificazioni ESG</span><span lang="en">Governance, Social and ESG Certifications</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="reporting-esg-csrd">
           <time datetime="2026-11-10">10.11.2026</time>
           <h3 lang="it">Nuovi ESRS in vigore: chi firma l&#x27;informativa e cosa cambia per le PMI</h3><h3 lang="en">New ESRS in force: who signs the statement and what changes for SMEs</h3>
           <p lang="it">Da oggi i nuovi ESRS: alert per CFO su fair presentation e limited assurance, i tagli ai datapoint e l&#x27;incognita dell&#x27;information cap per le PMI.</p>
@@ -155,7 +176,7 @@ footer a{color:inherit}
           <a href="pillole/2026-11-10-esrs-in-vigore.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/reporting-esg-csrd.html">→ <span lang="it">Reporting ESG, CSRD e Bilancio di Sostenibilità</span><span lang="en">ESG Reporting, CSRD and Sustainability Reports</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="filiera-esg">
           <time datetime="2026-11-05">05.11.2026</time>
           <h3 lang="it">Senza dati paghi di più e perdi mercato</h3><h3 lang="en">Without data you pay more and lose market share</h3>
           <p lang="it">EUDR dal 30 dicembre e CBAM con ricarichi crescenti: due regole europee che trasformano il dato mancante in un costo e in un limite di mercato.</p>
@@ -163,7 +184,7 @@ footer a{color:inherit}
           <a href="pillole/2026-11-05-eudr-cbam-dati-mercato.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/filiera-esg.html">→ <span lang="it">Filiera ESG</span><span lang="en">Supply Chain ESG</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="consulenza-ambientale-compliance">
           <time datetime="2026-11-04">04.11.2026</time>
           <h3 lang="it">Il rischio climatico si gioca sito per sito</h3><h3 lang="en">Climate risk plays out site by site</h3>
           <p lang="it">Christine Lagarde avverte che l&#x27;estate appena passata non sarà l&#x27;ultima. I numeri sono macro, ma il rischio va misurato sito per sito, con dati verificabili.</p>
@@ -171,7 +192,7 @@ footer a{color:inherit}
           <a href="pillole/2026-11-04-estate-calda-rischio-sito-per-sito.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/consulenza-ambientale-compliance.html">→ <span lang="it">Consulenza Ambientale e Compliance</span><span lang="en">Environmental Advisory and Compliance</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="finanza-sostenibile-rating-credito">
           <time datetime="2026-11-03">03.11.2026</time>
           <h3 lang="it">Banche e investitori sono pronti. Mancano i dati</h3><h3 lang="en">Banks and investors are ready. The data is missing</h3>
           <p lang="it">Il 90% delle banche offre green loan e oltre l&#x27;80% degli investitori aumenterà gli investimenti sostenibili. Ma tutti chiedono la stessa cosa: dati affidabili e comparabili.</p>
@@ -182,7 +203,7 @@ footer a{color:inherit}
     </div>
     <h2 class="month"><span lang="it">Ottobre 2026</span><span lang="en">October 2026</span></h2>
     <div class="pills">
-        <article class="pill">
+        <article class="pill" data-temi="consulenza-ambientale-compliance">
           <time datetime="2026-10-29">29.10.2026</time>
           <h3 lang="it">No, Bruxelles non ha fissato nuovi limiti di temperatura</h3><h3 lang="en">No, Brussels has not set new temperature limits</h3>
           <p lang="it">1,5°C, 2°C e 3°C sono lo scenario su cui pianificare, non obiettivi. Intanto il 91% delle imprese non ha un piano concreto.</p>
@@ -190,7 +211,7 @@ footer a{color:inherit}
           <a href="pillole/2026-10-29-resilienza-climatica-scenari-temperatura.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/consulenza-ambientale-compliance.html">→ <span lang="it">Consulenza Ambientale e Compliance</span><span lang="en">Environmental Advisory and Compliance</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="governance-social-certificazioni-esg filiera-esg">
           <time datetime="2026-10-27">27.10.2026</time>
           <h3 lang="it">L&#x27;IA non è un&#x27;alternativa all&#x27;ESG: è la G di ESG</h3><h3 lang="en">AI is not an alternative to ESG: it is the G in ESG</h3>
           <p lang="it">Ralph Lauren toglie la sostenibilità dai bonus, Hyundai la porta nella filiera. Integrare vuol dire continuare a misurare.</p>
@@ -198,7 +219,7 @@ footer a{color:inherit}
           <a href="pillole/2026-10-27-ia-governance-esg-filiera.html"><span lang="it">Leggi la pillola</span><span lang="en">Read the note</span> →</a>
           <div class="tags"><a class="tag" href="temi/governance-social-certificazioni-esg.html">→ <span lang="it">Governance, Social e Certificazioni ESG</span><span lang="en">Governance, Social and ESG Certifications</span></a><a class="tag" href="temi/filiera-esg.html">→ <span lang="it">Filiera ESG</span><span lang="en">Supply Chain ESG</span></a></div>
         </article>
-        <article class="pill">
+        <article class="pill" data-temi="finanza-sostenibile-rating-credito">
           <time datetime="2026-10-22">22.10.2026</time>
           <h3 lang="it">Le banche prestano per la transizione. Ma ognuna fa domande diverse</h3><h3 lang="en">Banks are lending for the transition. But each asks different questions</h3>
           <p lang="it">Più credito ESG e stress test climatici dal 2027: serve una metodologia comune per non far compilare alle PMI tre questionari uguali.</p>
@@ -221,5 +242,13 @@ footer a{color:inherit}
 </script>
 <script>/* statistiche anonime GoatCounter, solo sul sito pubblicato */
 if(/(^|\.)christoyannis\.com$|github\.io$/.test(location.hostname)){var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter='https://cchristoyannis.goatcounter.com/count';document.body.appendChild(g)}</script>
+<script>/* indice dei temi: filtra l'elenco senza ricaricare; senza JavaScript le voci portano alle pagine tema */
+(function(){var box=document.getElementById('idx');if(!box)return;var links=box.querySelectorAll('a[data-t]'),go=box.querySelector('.go'),en=document.documentElement.lang==='en';
+function show(t){links.forEach(function(a){a.setAttribute('aria-pressed',String(a.dataset.t===t))});
+ document.querySelectorAll('article.pill').forEach(function(p){p.hidden=t!=='tutti'&&(' '+p.dataset.temi+' ').indexOf(' '+t+' ')<0});
+ document.querySelectorAll('h2.month').forEach(function(h){var g=h.nextElementSibling,any=g&&g.querySelector('article.pill:not([hidden])');h.hidden=!any;if(g)g.hidden=!any});
+ go.textContent='';if(t!=='tutti'){var a=box.querySelector('a[data-t="'+t+'"]'),l=document.createElement('a');l.href=a.getAttribute('href');l.textContent=(en?'Go to the theme page':'Vai alla pagina del tema')+' →';go.appendChild(l)}}
+links.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.t)})});})();
+</script>
 </body>
 </html>

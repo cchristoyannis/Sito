@@ -1,0 +1,5 @@
+Caratteri serviti dal sito (dal 2026-12, prima da Google Fonts).
+Tutti sotto SIL Open Font License 1.1: testi completi nei file OFL-*.txt.
+- archivo.woff2: Archivo (The Archivo Project Authors), sottoinsieme latin, variabile ridotta a peso 500-800 e larghezza 100-118%.
+- plex-sans.woff2, plex-mono-500.woff2: IBM Plex Sans e IBM Plex Mono (IBM Corp.), sottoinsieme latin come distribuito da Google Fonts, non modificati.
+- spectral-italic-400/500.woff2: Spectral corsivo (The Spectral Project Authors), sottoinsieme latin come distribuito da Google Fonts.
