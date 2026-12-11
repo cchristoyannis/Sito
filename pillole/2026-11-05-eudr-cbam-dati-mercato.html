@@ -14,8 +14,15 @@
 <meta content="https://christoyannis.com/img/constantino.jpg" property="og:image"/>
 <meta content="2026-11-05" property="article:published_time"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Senza dati paghi di più e perdi mercato", "datePublished": "2026-11-05", "inLanguage": ["it", "en"], "url": "https://christoyannis.com/pillole/2026-11-05-eudr-cbam-dati-mercato.html", "description": "EUDR dal 30 dicembre e CBAM con ricarichi crescenti: due regole europee che trasformano il dato mancante in un costo e in un limite di mercato.", "author": {"@type": "Person", "name": "Constantino Christoyannis", "url": "https://christoyannis.com/"}}</script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&amp;family=Spectral:ital,wght@1,400;1,500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link as="font" crossorigin="" href="/fonts/archivo.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/plex-sans.woff2" rel="preload" type="font/woff2"/>
+<style>/* caratteri serviti dal sito (cartella /fonts, licenze OFL lì dentro): nessuna richiesta a Google */
+@font-face{font-family:"Archivo";src:url(/fonts/archivo.woff2) format("woff2");font-weight:500 800;font-stretch:100% 118%;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(/fonts/plex-sans.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/fonts/plex-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Spectral";src:url(/fonts/spectral-italic-400.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Spectral";src:url(/fonts/spectral-italic-500.woff2) format("woff2");font-style:italic;font-weight:500;font-display:swap}
+</style>
 <style>
 :root{
   --deep:#0a1631; --deep-2:#173561; --on-deep:#eef2f8; --on-deep-muted:#a9b8d2;
@@ -80,6 +87,15 @@ article.note{max-width:68ch}
 footer{background:var(--deep);color:var(--on-deep-muted);font-size:.85rem}
 footer .wrap{padding-block:24px}
 footer a{color:inherit}
+/* leggibilità (12.2026): righe da ~70 caratteri, testo più grande su schermo largo, numero chiave, tema come link semplice */
+@media (min-width:900px){body{font-size:18px}}
+article.note,.related,.nav{max-width:40rem}
+.amb a{border:0;padding:0;letter-spacing:.06em;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.amb a:hover,.amb a:focus-visible{background:none;color:var(--ink)}
+.num{border:1px solid var(--rule);border-left:4px solid var(--brass);background:var(--paper);padding:18px 22px;margin:0 0 30px}
+.num p{margin:0;color:var(--muted);font-size:1rem;line-height:1.5}
+.num .k{display:block;font:500 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--brass-ink);margin-bottom:6px}
+.num b{display:block;font-family:var(--head);font-weight:800;font-stretch:115%;font-size:2.4rem;line-height:1;color:var(--ink);margin-bottom:6px;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -90,10 +106,11 @@ footer a{color:inherit}
 <main>
 <div class="wrap">
 <article class="note">
-<p class="kicker"><span lang="it">Pillola ESG</span> · <time datetime="2026-11-05">05.11.2026</time></p>
+<p class="kicker"><span lang="it">Pillola ESG</span> · <time datetime="2026-11-05">05.11.2026</time> · <span lang="it">1 min di lettura</span></p>
 <nav aria-label="Ambiti" class="amb"><a href="../temi/filiera-esg.html">→ <span lang="it">Filiera ESG</span></a></nav>
 <h1 lang="it">Senza dati paghi di più e perdi mercato</h1>
 <p class="lead" lang="it">EUDR dal 30 dicembre e CBAM con ricarichi crescenti: due regole europee che trasformano il dato mancante in un costo e in un limite di mercato.</p>
+<aside class="num"><p lang="it"><span class="k">Il numero</span><b>30%</b>il ricarico CBAM nel 2028 per chi importa senza emissioni verificate, dal 10% di quest'anno (ESG Today).</p></aside>
 <div class="text">
 <p lang="it">Due regole europee, un solo messaggio: senza dati paghi di più e perdi fette di mercato.</p>
 <h2 lang="it">EUDR: tracciabilità obbligatoria dal 30 dicembre</h2>
