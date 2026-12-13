@@ -102,6 +102,31 @@ footer a{color:inherit}
 .others a{display:inline-block;padding:6px 12px;border:1px solid var(--rule);color:var(--ledger);text-decoration:none;font-size:.88rem;font-weight:500}
 .others a:hover{border-color:var(--brass)}
 .num{border:1px solid var(--rule);border-left:4px solid var(--brass);background:var(--paper);padding:18px 22px;margin:0 0 30px}.num p{margin:0;color:var(--muted);font-size:1rem;line-height:1.5}.num .k{display:block;font:500 .74rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--brass-ink);margin-bottom:6px}.num b{display:block;font-family:var(--head);font-stretch:112%;font-size:2.4rem;line-height:1.1;color:var(--ink);margin-bottom:4px}
+/* guida con tabelle (13.12.2026) */
+.tema .upd{font:500 .74rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brass-ink);margin:0 0 14px}
+.toc{border:1px solid var(--rule);background:var(--paper);padding:16px 22px;margin:0 0 8px}
+.toc .k{display:block;font:500 .74rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--brass-ink);margin-bottom:6px}
+.toc ol{margin:0;padding-left:1.3em}.toc li{padding:2px 0}.toc a{color:var(--ledger);text-decoration:none;font-weight:500}.toc a:hover{text-decoration:underline}
+.tema .text h2 .n{font:500 .8rem var(--mono);color:var(--brass-ink);margin-right:10px;vertical-align:2px}
+.tema .text h3{font:500 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:1.4em 0 .4em}
+.tbl{overflow-x:auto;margin:6px 0 1.4em;border:1px solid var(--rule);border-top:3px solid var(--brass);background:var(--paper);-webkit-overflow-scrolling:touch}
+@media (min-width:900px){.tbl.t4{width:min(1060px,calc(100vw - 40px))}}
+.tbl table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.45}
+.tbl.t4 table{min-width:720px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--rule)}
+.tbl tbody tr:last-child>*{border-bottom:0}
+.tbl thead th{font:500 .7rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brass-ink);background:var(--paper-2);white-space:nowrap}
+.tbl tbody th{font-family:var(--head);font-stretch:108%;font-weight:600;color:var(--ink);background:var(--paper);min-width:150px}
+.tbl.t4 tbody th,.tbl.t4 thead th:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--rule)}
+.tbl.t4 thead th:first-child{background:var(--paper-2)}
+.tbl td{color:var(--ink)}
+.tbl tbody tr:nth-child(even)>*{background:color-mix(in srgb,var(--paper-2) 45%,var(--paper))}
+@media (max-width:640px){.tbl tbody th{min-width:0;width:118px;font-size:.84rem}.tbl th,.tbl td{padding:9px 10px}.tbl.t4 table{min-width:640px}.tbl.t4::before{content:"scorri la tabella →";display:block;font:500 .66rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:6px 10px;position:sticky;left:0}}
+ul.g{margin:0 0 1.1em;padding-left:1.1em}ul.g li{margin:0 0 .6em}
+.faq{border-top:1px solid var(--rule);padding:12px 0}.faq:last-of-type{border-bottom:1px solid var(--rule);margin-bottom:1.4em}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;position:relative;padding-right:28px}.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:-2px;font:500 1.2rem var(--mono);color:var(--brass-ink)}.faq[open] summary::after{content:"−"}
+.faq p{margin:.6em 0 0;color:var(--ink)}
 </style>
 </head>
 <body class="is-en">
