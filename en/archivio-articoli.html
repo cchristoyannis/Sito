@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link href="https://christoyannis.com/en/archivio-articoli.html" rel="canonical"/><meta content="en_GB" property="og:locale"/><link href="https://christoyannis.com/archivio-articoli.html" hreflang="it" rel="alternate"/><link href="https://christoyannis.com/en/archivio-articoli.html" hreflang="en" rel="alternate"/><link href="https://christoyannis.com/archivio-articoli.html" hreflang="x-default" rel="alternate"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Caffè Corretto archive: all articles · Constantino Christoyannis</title>
+<meta content="Every issue of Caffè Corretto, Constantino Christoyannis's ESG newsletter: ESG news from Italian and international markets, with his point of view." name="description"/>
+<link as="font" crossorigin="" href="/fonts/archivo.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/plex-sans.woff2" rel="preload" type="font/woff2"/>
+<style>/* caratteri serviti dal sito (cartella /fonts, licenze OFL lì dentro): nessuna richiesta a Google */
+@font-face{font-family:"Archivo";src:url(/fonts/archivo.woff2) format("woff2");font-weight:500 800;font-stretch:100% 118%;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(/fonts/plex-sans.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/fonts/plex-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Spectral";src:url(/fonts/spectral-italic-400.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Spectral";src:url(/fonts/spectral-italic-500.woff2) format("woff2");font-style:italic;font-weight:500;font-display:swap}
+</style>
+<style>
+:root{
+  --deep:#0a1631; --deep-2:#173561; --on-deep:#eef2f8; --on-deep-muted:#a9b8d2;
+  --paper:#ffffff; --paper-2:#f1f4f9; --ink:#121c2e; --muted:#5a6578; --rule:#d8dfe9;
+  --brass:#c9a24a; --brass-ink:#7a5c1c; --ledger:#1d4e89;
+  --head:"Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body:"IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --serif:"Spectral", Georgia, serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --deep:#060e20; --deep-2:#0f2142; --paper:#0b1424; --paper-2:#111d33; --ink:#e7ecf3; --muted:#9daac0; --rule:#22304a;
+  --brass-ink:#d9b45e; --ledger:#8fb8ec; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --deep:#060e20; --deep-2:#0f2142; --paper:#0b1424; --paper-2:#111d33; --ink:#e7ecf3; --muted:#9daac0; --rule:#22304a;
+  --brass-ink:#d9b45e; --ledger:#8fb8ec; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--paper-2);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px, env(safe-area-inset-left, 0px));padding-right:max(20px, env(safe-area-inset-right, 0px))}
+h1,h2,h3{font-family:var(--head);font-stretch:112%;letter-spacing:-.015em;margin:0}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+body:not(.is-en) [lang="en"]{display:none!important}
+body.is-en [lang="it"]{display:none!important}
+.kicker{font:500 .74rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--brass-ink);margin:0 0 14px}
+header.top{background:var(--deep);color:var(--on-deep)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:16px}
+.back{font:500 .74rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--on-deep);text-decoration:none}
+.back:hover{color:var(--brass)}
+.lang{display:flex;gap:2px}
+.lang button{font:500 .74rem var(--mono);letter-spacing:.08em;background:transparent;color:var(--on-deep-muted);border:1px solid transparent;padding:4px 7px;cursor:pointer;border-radius:2px}
+.lang button[aria-pressed="true"]{color:var(--on-deep);border-color:rgba(255,255,255,.3)}
+main{min-height:80vh}
+main .wrap{padding-block:56px 72px}
+.head{margin-bottom:36px}
+.head h1{font-size:clamp(2rem,4vw,3rem);font-weight:800;line-height:1.05;margin-bottom:12px}
+.head p{margin:0;max-width:60ch;color:var(--muted)}
+.month{font:500 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:36px 0 14px}
+.month:first-of-type{margin-top:0}
+.pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pill{background:var(--paper);border:1px solid var(--rule);padding:24px;display:flex;flex-direction:column;gap:12px;transition:transform .2s,border-color .2s}
+.pill:hover{transform:translateY(-3px);border-color:var(--brass)}
+.pill time{font:500 .72rem var(--mono);letter-spacing:.12em;color:var(--brass-ink)}
+.pill h3{font-size:1.2rem;font-weight:700;line-height:1.2}
+.pill p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.pill a{font-weight:600;font-size:.9rem;color:var(--ledger);text-decoration:none}
+.pill a:hover{text-decoration:underline}
+.pill .tags{display:flex;flex-wrap:wrap;gap:6px}.pill a.tag{font:500 .72rem var(--mono);letter-spacing:.12em;color:var(--brass-ink);border:1px solid var(--brass-ink);padding:4px 8px;line-height:1.35}.pill a.tag:hover,.pill a.tag:focus-visible{text-decoration:none;background:var(--brass-ink);color:var(--paper)}
+
+@media (max-width:900px){.pills{grid-template-columns:1fr}}
+footer{background:var(--deep);color:var(--on-deep-muted);font-size:.85rem}
+footer .wrap{padding-block:24px}
+footer a{color:inherit}
+/* indice dei temi (12.2026): voci che sono link alle pagine tema e, con JavaScript, filtri */
+.idx{position:sticky;top:0;z-index:5;background:var(--paper-2);padding:12px 0 14px;margin:0 0 26px;border-bottom:1px solid var(--rule)}
+.idx p{font:500 .74rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.idx ul{list-style:none;margin:0;padding:0;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.idx ul::-webkit-scrollbar{display:none}
+.idx ul a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font-weight:600;font-size:.9rem;text-decoration:none;white-space:nowrap;border-radius:999px}
+.idx ul a small{font:500 .72rem var(--mono);color:var(--muted)}
+.idx ul a[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:var(--on-deep)}
+.idx ul a[aria-pressed="true"] small{color:var(--on-deep-muted)}
+.idx ul a:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.idx .go{display:block;margin:10px 0 0;font-size:.9rem;min-height:1.3em}.idx .go a{color:var(--ledger);font-weight:600}
+@media (min-width:900px){.idx ul{flex-wrap:wrap;overflow:visible}}
+.pill .tags a.tag{border:0;padding:0;letter-spacing:.06em;text-decoration:underline;text-underline-offset:3px}.pill .tags a.tag:hover,.pill .tags a.tag:focus-visible{background:none;color:var(--ink)}
+</style>
+</head>
+<body class="is-en">
+<header class="top"><div class="wrap">
+<a class="back" href="./#articoli">← <span lang="en">Back to the site</span></a>
+<div aria-label="Lingua / Language" class="lang" role="group"><button aria-pressed="false" id="btn-it" type="button">IT</button><button aria-pressed="true" id="btn-en" type="button">EN</button></div>
+</div></header>
+<main>
+<div class="wrap">
+<div class="head">
+<p class="kicker"><span lang="en">Newsletter</span></p>
+<h1 lang="en"><em>Caffè Corretto</em>: all articles</h1>
+
+<p lang="en">In Italy, a caffè corretto is an espresso “corrected” with a dash of spirit. Here the coffee is the week's ESG news from Italian and international markets, and the correction is my point of view, put on the table so we can discuss how it affects people and companies.</p>
+</div>
+<!-- Generato da strumenti/genera_articoli.py: non modificare a mano. -->
+<!-- ARCHIVIO-ARTICOLI-START -->
+<h2 class="month"><span lang="en">December 2026</span></h2>
+<div class="pills">
+<article class="pill">
+<img alt="Pen and wash drawing: a person at a desk, head in hands, between towering stacks of paper and binders labelled CSRD, VSME, GRI and ESRS, next to a cup of coffee" height="1080" lang="en" loading="lazy" src="../img/articolo-csrd-omnibus.jpg" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 16px" width="1920"/>
+<time datetime="2026-12-16">16.12.2026</time>
+<h3 lang="en">Sustainability reporting after the Omnibus: what is left of the CSRD, a journey through GRI, ESRS and VSME</h3>
+
+<p lang="en">After the Omnibus there are three roads: ESRS, GRI and the voluntary standard. What sets them apart, why dropping sector standards matters and why value is created after the report.</p>
+<a href="articoli/csrd-dopo-omnibus-gri-esrs-vsme.html"><span lang="en">Read the article</span> →</a>
+</article>
+<article class="pill">
+<img alt="White round table seen from above with a scale in the centre and professionals seated, with the article title" height="1080" lang="en" loading="lazy" src="../img/articolo-kpi-esrs.jpg" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 16px" width="1920"/>
+<time datetime="2026-12-10">10.12.2026</time>
+<h3 lang="en">Fewer KPIs, fewer obliged: the demand for data remains</h3>
+
+<p lang="en">Fewer KPIs and fewer companies obliged under the CSRD: Europe seems to have taken a definitive step back on ESG reporting. Yet banks and clients will keep asking for data, and the operational need is more alive than ever.</p>
+<a href="articoli/kpi-esrs.html"><span lang="en">Read the article</span> →</a>
+</article>
+<article class="pill">
+<img alt="Two professionals in jackets seated at a marble table in a historic café, with two cups of coffee" height="1080" lang="en" loading="lazy" src="../img/articolo-lusso-filiera.jpg" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 16px" width="1920"/>
+<time datetime="2026-12-03">03.12.2026</time>
+<h3 lang="en">Luxury is played out in the supply chain</h3>
+
+<p lang="en">Gucci cuts list prices, leather goods production falls and the Milan Prosecutor asks brands for their supplier map: in luxury, value goes to those who can prove who makes their products, where and under what conditions.</p>
+<a href="articoli/lusso-filiera.html"><span lang="en">Read the article</span> →</a>
+</article>
+</div>
+<h2 class="month"><span lang="en">November 2026</span></h2>
+<div class="pills">
+<article class="pill">
+<img alt="Arid desert with cracked earth and rusted wreckage, a lone white tower in the background under a hazy sun" height="1080" lang="en" loading="lazy" src="../img/articolo-cop31.jpg" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 16px" width="1920"/>
+<time datetime="2026-11-26">26.11.2026</time>
+<h3 lang="en">COP fails, the risk stays in the company</h3>
+
+<p lang="en">COP31 ends without a deal, yet European rules, banks and energy keep weighing on companies. Out of 75 Italian companies, none treats geopolitics as a material topic in its own right.</p>
+<a href="articoli/cop31-rischio-resta-in-azienda.html"><span lang="en">Read the article</span> →</a>
+</article>
+</div>
+<!-- ARCHIVIO-ARTICOLI-END -->
+</div>
+</main>
+<footer><div class="wrap">© 2026 Constantino Christoyannis · <a href="../privacy.html">Privacy</a></div></footer>
+<script>
+(function(){
+  var body=document.body,bi=document.getElementById('btn-it'),be=document.getElementById('btn-en');
+  function set(l){body.classList.toggle('is-en',l==='en');document.documentElement.lang=l;bi.setAttribute('aria-pressed',l==='it');be.setAttribute('aria-pressed',l==='en');}
+  document.getElementById('btn-it').addEventListener('click',function(){location.href="../archivio-articoli.html"});document.getElementById('btn-en').addEventListener('click',function(){location.href="archivio-articoli.html"});
+  var start='it';try{if(localStorage.getItem('lang')==='en')start='en'}catch(e){}start='en';set(start);
+})();
+</script>
+<script>/* statistiche anonime GoatCounter, solo sul sito pubblicato */
+if(/(^|\.)christoyannis\.com$|github\.io$/.test(location.hostname)){var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter='https://cchristoyannis.goatcounter.com/count';document.body.appendChild(g)}</script>
+<script>/* indice dei temi: filtra l'elenco senza ricaricare; senza JavaScript le voci portano alle pagine tema */
+(function(){var box=document.getElementById('idx');if(!box)return;var links=box.querySelectorAll('a[data-t]'),go=box.querySelector('.go'),en=document.documentElement.lang==='en';
+function show(t){links.forEach(function(a){a.setAttribute('aria-pressed',String(a.dataset.t===t))});
+ document.querySelectorAll('article.pill').forEach(function(p){p.hidden=t!=='tutti'&&(' '+p.dataset.temi+' ').indexOf(' '+t+' ')<0});
+ document.querySelectorAll('h2.month').forEach(function(h){var g=h.nextElementSibling,any=g&&g.querySelector('article.pill:not([hidden])');h.hidden=!any;if(g)g.hidden=!any});
+ go.textContent='';if(t!=='tutti'){var a=box.querySelector('a[data-t="'+t+'"]'),l=document.createElement('a');l.href=a.getAttribute('href');l.textContent=(en?'Go to the theme page':'Vai alla pagina del tema')+' →';go.appendChild(l)}}
+links.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.t)})});})();
+</script>
+</body>
+</html>
